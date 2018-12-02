@@ -60,7 +60,7 @@ https://soundiiz.com (ATENCIÓN, con cuenta free "solo" podremos convertir 200 c
 4. Yo personalmente selecciono "Eliminar Canciones Duplicadas" el resto igual.
 5. En el Paso 3 os pedirá el proveedor, escogemos Youtube.
 6. MUY INTERESANTE: Después de que haya terminado el proceso de conversión seleccionamos: "Mantener sincronizado". Así cualquier cambio que hagamos en la playlist de Spotify también se hará en la de Youtube.
-7.- En las opciones de la sincronización se puede guardar con las opciones por defecto.
+7. En las opciones de la sincronización se puede guardar con las opciones por defecto.
 
 https://www.youtube.com/playlist?lis...nXKbRvviNdU04s
 
