@@ -37,9 +37,11 @@ COMO USAR "ORGANIZEYOURMUSIC":
 10.- La parte algo fastidiosa es que para hacer otra playlist, hay que empezar de nuevo desde el paso uno. No deja crear una playlist nueva. Así que ojo que puede hacernos añadir más canciones en una playlist sin querer.
 
 Aquí tenéis el resultado: LoboEstelar - Combat:
+
 https://open.spotify.com/user/hoksil...TXiiQTD-DAeivw
 
 y Aquí una del espacio cogiendo todas las que selían como "chill y "sad": LoboEstelar - Space:
+
 https://open.spotify.com/user/hoksil...QSeY6cFIPPTJ2Q
 
 
