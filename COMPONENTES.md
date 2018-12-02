@@ -82,3 +82,6 @@ Descarga de G19 Companion: https://apps.magicmau.nl/EliteG19s/EliteG19s-latest.m
 - EDDI lee datos de una variedad de fuentes para proporcionar a los jugadores información adicional durante el juego, y también con eventos que pueden desencadenar cosas como respuestas habladas o acciones de VoiceAttack.
 
 Descarga de EDDI https://github.com/EDCD/EDDI/releases 
+
+
+Textos recogidos de los foros por @7x5 en http://ingenieros.eliteesp.es
