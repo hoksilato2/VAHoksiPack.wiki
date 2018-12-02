@@ -65,7 +65,3 @@ https://soundiiz.com (ATENCIÓN, con cuenta free "solo" podremos convertir 200 c
 https://www.youtube.com/playlist?lis...nXKbRvviNdU04s
 
 La ventaja de usar playlist de Youtube, es que cuando se escuchan por el G19s no se reproducen los anuncios. Además, podemos tener el vídeo al lado (ojo con las adsl lentas).
-
-@LoboEstelar, yo he hecho estas como test, pero si te animas a hacerlo con las tuyas pongo en el HoksiPack las tuyas para que si haces cambios se vean reflejados.
-
-Y hasta aquí el tocho, espero que no haya muchos errores he ido un poco a saco.
