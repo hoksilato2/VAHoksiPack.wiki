@@ -25,16 +25,16 @@ Esta web te puede analizar la playlist que quieras y separártela por géneros, 
 
 ## COMO USAR "ORGANIZEYOURMUSIC":
 
-1.- Después de vincular vuestra cuenta de Spotify os preguntará que queréis hacer.
-2.- Seleccionad la opción "A specific playlist" y copias la dirección URI de la playlist de Spotify.
-3.- Yo he cogido la de LoboEstelar (que previamente le he dado a seguir, of course)
-4.- Luego vamos al apartado "The Plots" y ponemos las siguientes opciones: X axis: loudness, Y axis: energy Size: lo que os apetezca da igual.
-5.- En la lista del frame de la izquierda de la web, seleccionar en "MOODS" todos los que queráis, os separará por color los distintos "sentimientos" detectados en las canciones de la playlist.
-6.- Clicando en la leyenda, podréis filtrar por "moods" y clicando en los puntitos podréis escuchar un trozo de la pista (cada punto es una pista)
-7.- Una vez tenemos claro los flitros y que canciones queremos para una playlist u otra, deberemos jugar con los filtros en las leyendas y la herramienta de selección "box selecto" o "lasso select" 
-8.- Como si de photoshop se tratara, seleccionamos las pistas que queramos para la primera playlist. He seleccionado "epicore", "amped" y "anger" de la leyenda y he seleccionado todas las pistas de un 50% de energía para arriba.
-9.- Una vez seleccionadas las pistas vamos al menú "STAGING PLAYLIST". Le ponemos un nombre a la Playlist y le damos a "Save Playlist"
-10.- La parte algo fastidiosa es que para hacer otra playlist, hay que empezar de nuevo desde el paso uno. No deja crear una playlist nueva. Así que ojo que puede hacernos añadir más canciones en una playlist sin querer.
+1. Después de vincular vuestra cuenta de Spotify os preguntará que queréis hacer.
+2. Seleccionad la opción "A specific playlist" y copias la dirección URI de la playlist de Spotify.
+3. Yo he cogido la de LoboEstelar (que previamente le he dado a seguir, of course)
+4. Luego vamos al apartado "The Plots" y ponemos las siguientes opciones: X axis: loudness, Y axis: energy Size: lo que os apetezca da igual.
+5. En la lista del frame de la izquierda de la web, seleccionar en "MOODS" todos los que queráis, os separará por color los distintos "sentimientos" detectados en las canciones de la playlist.
+6. Clicando en la leyenda, podréis filtrar por "moods" y clicando en los puntitos podréis escuchar un trozo de la pista (cada punto es una pista)
+7. Una vez tenemos claro los flitros y que canciones queremos para una playlist u otra, deberemos jugar con los filtros en las leyendas y la herramienta de selección "box selecto" o "lasso select" 
+8. Como si de photoshop se tratara, seleccionamos las pistas que queramos para la primera playlist. He seleccionado "epicore", "amped" y "anger" de la leyenda y he seleccionado todas las pistas de un 50% de energía para arriba.
+9. Una vez seleccionadas las pistas vamos al menú "STAGING PLAYLIST". Le ponemos un nombre a la Playlist y le damos a "Save Playlist"
+10. La parte algo fastidiosa es que para hacer otra playlist, hay que empezar de nuevo desde el paso uno. No deja crear una playlist nueva. Así que ojo que puede hacernos añadir más canciones en una playlist sin querer.
 
 Aquí tenéis el resultado: LoboEstelar - Combat:
 
@@ -54,12 +54,12 @@ Como no todo el mundo tiene cuenta premium Spotify, podemos convertir cualquier 
 
 https://soundiiz.com (ATENCIÓN, con cuenta free "solo" podremos convertir 200 canciones)
 
-1.- Después de registraros, vinculáis la cuenta de Spotify y la de Youtube seleccionando los proveedores de la izquierda. Os avisará para usar el botón "Conectar"
-2.- Seleccionáis la playlist a convertir. En este caso LoboEstelar - Space por ejemplo.
-3.- Clicáis en los "..." de la derecha -> "Convertir a..."
-4.- Yo personalmente selecciono "Eliminar Canciones Duplicadas" el resto igual.
-5.- En el Paso 3 os pedirá el proveedor, escogemos Youtube.
-6.- MUY INTERESANTE: Después de que haya terminado el proceso de conversión seleccionamos: "Mantener sincronizado". Así cualquier cambio que hagamos en la playlist de Spotify también se hará en la de Youtube.
+1. Después de registraros, vinculáis la cuenta de Spotify y la de Youtube seleccionando los proveedores de la izquierda. Os avisará para usar el botón "Conectar"
+2. Seleccionáis la playlist a convertir. En este caso LoboEstelar - Space por ejemplo.
+3. Clicáis en los "..." de la derecha -> "Convertir a..."
+4. Yo personalmente selecciono "Eliminar Canciones Duplicadas" el resto igual.
+5. En el Paso 3 os pedirá el proveedor, escogemos Youtube.
+6. MUY INTERESANTE: Después de que haya terminado el proceso de conversión seleccionamos: "Mantener sincronizado". Así cualquier cambio que hagamos en la playlist de Spotify también se hará en la de Youtube.
 7.- En las opciones de la sincronización se puede guardar con las opciones por defecto.
 
 https://www.youtube.com/playlist?lis...nXKbRvviNdU04s
