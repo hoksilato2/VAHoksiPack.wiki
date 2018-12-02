@@ -23,7 +23,7 @@ http://organizeyourmusic.playlistmachinery.com
 
 Esta web te puede analizar la playlist que quieras y separártela por géneros, energía, tempos, etc. Así que nos hace el mayor de los trabajos. Aunque luego a medida que vayamos escuchándolas habrá canciones que prefiramos moverlas de una playlist a otra.
 
-##COMO USAR "ORGANIZEYOURMUSIC":
+## COMO USAR "ORGANIZEYOURMUSIC":
 
 1.- Después de vincular vuestra cuenta de Spotify os preguntará que queréis hacer.
 2.- Seleccionad la opción "A specific playlist" y copias la dirección URI de la playlist de Spotify.
@@ -48,7 +48,7 @@ https://open.spotify.com/user/hoksil...QSeY6cFIPPTJ2Q
 Y ahora lo último (vaya peñazo ¿verdad? xD):
 
 
-##Pasar de Spotify a Youtube
+## Pasar de Spotify a Youtube
 
 Como no todo el mundo tiene cuenta premium Spotify, podemos convertir cualquier playlist de Spotify a Youtube mediante la siguiente herramienta:
 
