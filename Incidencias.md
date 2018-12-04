@@ -1,11 +1,11 @@
 - BindED no carga los binds que tengo configurados en el juego:
-Solución 1: Mira que los binds sean de teclado. BindED no recoge ningún botón de mouse ni mando o Joystick.
-Solución 2: Si los binds son de teclado y sigue sin funcionar, mira de abrir VoiceAttack como administrador.
+     - Solución 1: Mira que los binds sean de teclado. BindED no recoge ningún botón de mouse ni mando o Joystick.
+     - Solución 2: Si los binds son de teclado y sigue sin funcionar, mira de abrir VoiceAttack como administrador.
 
 
 - Tengo la versión Steam de VoiceAttack, pero se configura:
-Causa: Por un error que estoy intentando averiguar, el encapsulador 7zip no deja que saque listas de software x86.
-Solución: 
+     - Causa: Por un error que estoy intentando averiguar, el encapsulador 7zip no deja que saque listas de software x86.
+     - Solución: 
 
      1. Descargas la versión 80beta1: https://1drv.ms/u/s!AtU0ym2slNFVhNwdZ3NgbmwVz0EY8Q
 
