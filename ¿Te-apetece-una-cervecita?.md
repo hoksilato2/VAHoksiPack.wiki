@@ -6,8 +6,9 @@ Este proyecto empezó hará exactamente un año. El tiempo invertido está siend
 
 ¡Gracias y a vuestra salud!
 
-[![paypal](https://i.ibb.co/YT0fQfc/cafe.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=P9LSNWKXKGXAC&item_name=HoksiPack&currency_code=EUR&amount=2.8&source=url)
-[![paypal](https://i.ibb.co/R3YwHv5/birra.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=P9LSNWKXKGXAC&item_name=HoksiPack&currency_code=EUR&amount=1.1&source=url
+[![paypal](https://i.ibb.co/YT0fQfc/cafe.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=P9LSNWKXKGXAC&item_name=HoksiPack&currency_code=EUR&amount=1.1&source=url
+)
+[![paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=P9LSNWKXKGXAC&item_name=HoksiPack&currency_code=EUR&amount=2.8&source=url
 )
 [![paypal](https://i.ibb.co/MnbC5hg/coctel.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=P9LSNWKXKGXAC&item_name=HoksiPack&currency_code=EUR&source=url)
 
