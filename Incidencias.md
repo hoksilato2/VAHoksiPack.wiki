@@ -18,3 +18,11 @@
 5.       Ejecuta COMO ADMINISTRADOR el script "install_pack.cmd"
 
 5.       Aunque le digas no a todo, hay un momento que te detectará la instalación en Steam, le dices que si quieres configurarla y voilà!
+
+- ### Lo he probado todo y aún así VoiceAttack no se me configura solo.
+     - Causa: Quizás hayas tenido antes la versión de VA standalone y ahora tienes la Steam o viceversa
+     - Solución: Limpiar todo rastro de VoiceAttack en tu ordenador
+          1. Desinstala VoiceAttack, EDDI y G19s
+          2. Eliminar carpeta %localappdata%\Voiceattack.com
+          3. Eliminar carpeta %appdata%\Voiceattack (ojo si tenías configuraciones guardadas, copialas antes en otro sitio)
+          4. Vuelve a ejecutar HoksiPack diciendole que Si a todas las opciones.
