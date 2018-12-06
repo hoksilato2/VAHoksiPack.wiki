@@ -23,6 +23,6 @@
      - Causa: Quizás hayas tenido antes la versión de VA standalone y ahora tienes la Steam o viceversa
      - Solución: Limpiar todo rastro de VoiceAttack en tu ordenador
           1. Desinstala VoiceAttack, EDDI y G19s
-          2. Eliminar carpeta %localappdata%\Voiceattack.com
-          3. Eliminar carpeta %appdata%\Voiceattack (ojo si tenías configuraciones guardadas, copialas antes en otro sitio)
+          2. Elimina carpeta %localappdata%\Voiceattack.com
+          3. Elimina carpeta %appdata%\Voiceattack (ojo si tenías configuraciones guardadas)
           4. Vuelve a ejecutar HoksiPack diciendole que Si a todas las opciones.
