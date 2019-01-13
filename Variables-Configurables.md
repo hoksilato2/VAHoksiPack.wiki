@@ -59,7 +59,7 @@ Entre '[ ]' están todas las frases separados por ';' que Shirka escogerá decir
 
 **Ejemplos:**
 ```
-[Inmediatamente;Claro] [; comandante]
+[Inmediatamente;Claro] [;comandante]
 ```
 
 **Resultado posibles:**
