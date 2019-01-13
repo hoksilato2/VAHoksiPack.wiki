@@ -68,5 +68,5 @@ Entre '[ ]' están todas las frases separados por ';' que Shirka escogerá decir
 3. Inmediatamente comandante
 4. Claro comandante
 
-Fíjate en la ';' sola delante de 'Comandante'. Esa lo que hace es que una de las opciones sea que no diga nada después de lo anterior.
+Fíjate en la ';' sola delante de 'Comandante'. Esa lo que hace es que una de las opciones sea que no diga nada después de lo anterior. Podría estar después de comandante en lugar de antes y haría el mismo efecto.
 
